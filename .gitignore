@@ -1,0 +1,37 @@
+# ── Data & model cache (large binary files) ──────────────────────────────────
+data/
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Dense index files (rebuilt by build_corpus.py) ────────────────────────────
+*.npy
+*.pkl
+
+# ── Secrets & local config ────────────────────────────────────────────────────
+.env
+*.env
+secrets.py
+
+# ── OS / editor junk ─────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+~$*
+*.swp
+.idea/
+.vscode/
+
+# ── Pytest cache ──────────────────────────────────────────────────────────────
+.pytest_cache/
+pytest-cache-files*/
+.coverage
